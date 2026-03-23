@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body{
+        background-color: oldlace;
+    }
+    h2{
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 28px;
+        font-weight: 800;
+    }
+</style>
+</head>
+
+<body>
+    <h2>JavaScript Objects Data Structure and Array.</h2>
+    <script>
+        var student = {
+            name: 'Tawhid Mamun Wafi',
+            fav_sport: 'Football'
+        };
+        var color = ["white", "black", "red", "green", "blue"];
+        document.write("My name is " + student.name,
+                "<br>", "My favorite sport is  "
+            + student.fav_sport);
+            document.write("<br><br> Before poping, the colors are  : " + color.join(" || "));
+            document.write("<br> My favourite color is " + color[1]);
+            color.pop();
+                document.write("<br> After poping, the colors are : " + color.join(" || "));
+    </script>
+</body>
